@@ -1,0 +1,15 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large model files
+yolov3.weights
+emotion_model.yml
+
+# Environment files
+.env
+venv/
+
+# Jupyter temporary files
+.ipynb_checkpoints/

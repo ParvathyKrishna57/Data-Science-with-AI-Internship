@@ -1,0 +1,17 @@
+insert into Student_Reg(Name,Department,Email,Sem) values("arjun", "Bca","arjun12@gmail.com","3rdsem")
+insert into Student_Reg(Name,Department,Email,Sem) values("parvathy", "Bca","parvathy@gmail.com","5thsem")
+select * from Student_Reg
+select * from Student_Reg where Department = "Bca"
+select * from Student_Reg where Name like'%a'
+select * from Student_Reg,Mark
+select * from Student_Reg , Mark where Student_Reg.rollno =Mark.Rollno
+select * from Student_Reg join mark on (Student_Reg.rollno=mark.Rollno)
+
+select Student_Reg.Name,Student_Reg.rollno, Mark.Mark1, Mark.Mark2, Mark.Mark3, from Student_Reg join mark on (Student_Reg.rollno=mark.Rollno)
+
+select s.Name,s.rollno,m.Mark1,m.Mark2,m.Mark3 from Student_Reg s join Mark m on (s.rollno=m.Rollno)
+
+select s.Name,s.rollno,m.Mark1,m.Mark2,m.Mark3 , (m.Mark1+m.Mark2+m.Mark3) as Total from Student_Reg s join Mark m on (s.rollno=m.Rollno)
+
+#to bill an order 
+select o.o_id,c.c_name,p.p_name,p.price,o.quantity ,(p.price*o.quantity) as Total form orders o join product p on o.p_id = p.p_id join categories c on p.c_id = c.c_id

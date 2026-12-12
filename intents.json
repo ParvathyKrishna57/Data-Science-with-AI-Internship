@@ -1,0 +1,112 @@
+{
+        "intents": [
+           {
+              "tag": "greeting",
+              "patterns": ["Hi there", "How are you", "Is anyone there?", "Hey", "Hola", "Hello", "Good day"],
+              "responses": ["Hello, thanks for asking", "Good to see you again", "Hi there, how can I assist you with your device today?"],
+              "context": [""]
+           },
+           {
+              "tag": "goodbye",
+              "patterns": ["Bye", "See you later", "Goodbye", "Nice chatting to you, bye", "Till next time"],
+              "responses": ["See you!", "Have a nice day", "Bye! Come back again soon."],
+              "context": [""]
+           },
+           {
+              "tag": "screen_issue",
+              "patterns": ["My screen is black", "My screen is flickering", "The display is not working", "I can't see anything on my screen", "My screen is frozen"],
+              "responses": [
+                 "Try restarting the device.",
+                 "Check if the screen brightness is turned down or if the device is in sleep mode.",
+                 "If possible, try connecting to an external monitor to check if the issue is with the screen or the system itself.",
+                 "You may need to update your display drivers. Check for any available software updates."
+              ],
+              "context": [""]
+           },
+           {
+              "tag": "battery_issue",
+              "patterns": ["My battery is draining quickly", "My battery isn't charging", "Battery not working", "Battery charging issue", "My device is shutting down unexpectedly"],
+              "responses": [
+                 "Check if any apps are consuming too much power. You can see this in your battery usage settings.",
+                 "Try charging your device using a different charger to rule out any issues with the charging cable or adapter.",
+                 "If your battery isn't charging, try restarting the device and check the charging port for any dust or debris.",
+                 "Consider replacing the battery if it is old and no longer holds a charge."
+              ],
+              "context": [""]
+           },
+           {
+              "tag": "wifi_issue",
+              "patterns": ["My Wi-Fi is not working", "Can't connect to Wi-Fi", "Wi-Fi issues", "Internet is slow", "Wi-Fi keeps disconnecting"],
+              "responses": [
+                 "Ensure that Wi-Fi is turned on and that you're within range of your router.",
+                 "Restart your router and device, and try connecting again.",
+                 "Try forgetting the network and reconnecting by entering your Wi-Fi password again.",
+                 "Check if other devices can connect to the same network. If they can't, it might be an issue with your router."
+              ],
+              "context": [""]
+           },
+           {
+              "tag": "software_issue",
+              "patterns": ["The app is crashing", "Software is not responding", "My application froze", "I can't open certain apps", "My system is slow"],
+              "responses": [
+                 "Try restarting your device to refresh the system and clear any memory issues.",
+                 "Check if there are any pending software updates and install them.",
+                 "Uninstall and reinstall the app to fix potential corrupt files.",
+                 "Try clearing the cache of the application if it's still not working properly."
+              ],
+              "context": [""]
+           },
+           {
+              "tag": "printer_issue",
+              "patterns": ["My printer is not working", "Printer offline", "Can't print", "My printer is not responding", "Printer is giving an error"],
+              "responses": [
+                 "Ensure that your printer is turned on and connected to the device properly.",
+                 "Check for any paper jams or low ink/toner issues.",
+                 "Make sure that the printer is set as the default printer in your settings.",
+                 "Try restarting both your printer and your device to see if it resolves the issue."
+              ],
+              "context": [""]
+           },
+           {
+              "tag": "mouse_issue",
+              "patterns": ["My mouse is not working", "Mouse not responding", "Mouse cursor is frozen", "The mouse isn't clicking"],
+              "responses": [
+                 "Try restarting your computer to see if the mouse starts responding.",
+                 "Check if the mouse is properly connected. Try using a different USB port.",
+                 "If you're using a wireless mouse, check the battery and try re-pairing it with your computer.",
+                 "You may need to reinstall or update the mouse drivers. Try going to the device manager to update them."
+              ],
+              "context": [""]
+           },
+           {
+              "tag": "keyboard_issue",
+              "patterns": ["My keyboard is not typing", "The keys are not working", "Keyboard is unresponsive", "I can't type anything on my keyboard"],
+              "responses": [
+                 "Try restarting your computer.",
+                 "Check if any keys are physically stuck or if there is any dirt obstructing the keys.",
+                 "If you're using a wireless keyboard, check the battery or reconnect the device.",
+                 "You may need to reinstall or update your keyboard drivers. Try going to device manager."
+              ],
+              "context": [""]
+           },
+           {
+              "tag": "noanswer",
+              "patterns": [],
+              "responses": ["Sorry, I can't understand you. Could you please clarify?", "I need more information to assist you better.", "Could you please explain your issue in more detail?"],
+              "context": [""]
+           },
+           {
+              "tag": "thanks",
+              "patterns": ["Thanks", "Thank you", "That's helpful", "Awesome, thanks", "Thanks for helping me"],
+              "responses": ["Happy to help!", "Anytime!", "Glad I could assist you!"],
+              "context": [""]
+           },
+           {
+              "tag": "goodbye",
+              "patterns": ["Bye", "See you later", "Goodbye", "Nice chatting to you, bye", "Till next time"],
+              "responses": ["See you! Let me know if you need further help.", "Take care!", "Goodbye, hope your issue gets resolved soon!"],
+              "context": [""]
+           }
+        ]
+     }
+     
